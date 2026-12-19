@@ -1,0 +1,6 @@
+PANEL DE ADMINISTRACIÓN (admin.html)
+Necesita publicar la web con GitHub + Netlify (una sola vez, desde un ordenador):
+1. Sube esta carpeta completa a un repositorio nuevo de GitHub (github.com > New > "uploading an existing file", arrastra la carpeta).
+2. En Netlify: Add new project > Import from Git > elige el repositorio. No cambies nada y pulsa Deploy.
+3. En Netlify > Project configuration > Environment variables, crea ADMIN_PASSWORD con tu contraseña (larga) y haz un nuevo deploy.
+4. Desde el iPhone abre https://TU-WEB.netlify.app/admin.html, entra y usa Compartir > Añadir a pantalla de inicio.
